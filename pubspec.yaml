@@ -1,0 +1,27 @@
+name: nuodong_barcode
+description: 本地离线条码扫描与文件管理工具（支持闪光灯、对焦、变焦、本地文件夹管理与Excel/CSV导出）。
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  mobile_scanner: ^5.2.3
+  path_provider: ^2.1.4
+  excel: ^4.0.6
+  csv: ^6.0.0
+  share_plus: ^10.0.2
+  permission_handler: ^11.3.1
+  intl: ^0.19.0
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
