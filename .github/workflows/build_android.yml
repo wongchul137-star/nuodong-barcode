@@ -19,7 +19,7 @@ jobs:
           flutter-version: '3.24.0'
           channel: 'stable'
       - name: Initialize missing platform files
-        run: flutter create --platforms=android .
+        run: flutter create --project-name nuodong_barcode --platforms=android .
       - name: Install dependencies
         run: flutter pub get
       - name: Build APK
